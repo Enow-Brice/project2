@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Foodie Restaurant</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>CHECE'S KITCHEN</h1>
+    <nav>
+      <input type="text" id="searchBar" placeholder="Search food..." onkeyup="searchFood()">
+    </nav>
+  </header>
+
+  <section id="menu">
+    <h2>Available Foods</h2>
+    <div class="menu-container" id="menu-container">
+      <div class="menu-item" data-name="soup">
+        <img src="soup.jpg" alt="soup">
+        <h3>Garri and Soup</h3>
+        <p>1500 FCFA</p>
+        <button onclick="addToCart('Garri and Soup', 1500)">Add to Cart</button>
+      </div>
+      <div class="menu-item" data-name="eru">
+        <img src="eru.jpg" alt="eru">
+        <h3>Eru</h3>
+        <p>1000 FCFA</p>
+        <button onclick="addToCart('Eru', 1000)">Add to Cart</button>
+      </div>
+      <div class="menu-item" data-name="salad">
+        <img src="rice and salad.jpg" alt="salad">
+        <h3>Fried rice and salad</h3>
+        <p>2000 FCFA</p>
+        <button onclick="addToCart('Fried rice and salad', 2000)">Add to Cart</button>
+      </div>
+      <div class="menu-item" data-name="rice">
+        <img src="rice.jpg" alt="rice">
+        <h3>Fried rice and chicken</h3>
+        <p>1500 FCFA</p>
+        <button onclick="addToCart('Fried rice and chicken', 1500)">Add to Cart</button>
+      </div>
+      <div class="menu-item" data-name="Chicken">
+        <img src="chicken.jpg" alt="Grilled Chicken">
+        <h3>Grilled Chicken</h3>
+        <p>2000 FCFA</p>
+        <button onclick="addToCart('Grilled Chicken', 2000)">Add to Cart</button>
+      </div>
+      <div class="menu-item" data-name="stew">
+        <img src="rice and stew.jpg" alt="rice and stew">
+        <h3>Rice and stew</h3>
+        <p>1000 FCFA</p>
+        <button onclick="addToCart('Rice and stew', 1000)">Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="cart">
+    <h2>Your Cart</h2>
+    <ul id="cart-items"></ul>
+    <p id="total">Total: $0</p>
+    <button onclick="checkout()">Place Order</button>
+  </section>
+
+  <footer>
+    <p>&copy; brico-tech 2025 Restaurant</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
